@@ -1,9 +1,9 @@
 {
-  "versionCode": 32,
-  "versionName": "1.7.20",
+  "versionCode": 33,
+  "versionName": "1.7.21",
   "minSupportedVersionCode": 1,
-  "apkUrl": "https://github.com/borisduin/public-releases/releases/download/pricereader-v1.7.20/app-release.apk",
-  "sha256": "ef5ba8882d3dfd36663b9923a9947c0d0db0118a7044dbcbb7ad9297c3a7d200",
-  "releaseNotes": "- Corrección de cierre inesperado (RejectedExecutionException) al cerrar o salir del escáner de códigos de barras\n- Se mantiene un único botón de escáner en la pantalla principal (se retira el ícono duplicado de la barra superior)\n- Imagen de producto más amplia en orientación vertical (portrait)\n- Barra superior (Toolbar) e íconos de barra de estado con alto contraste en modo claro y oscuro",
-  "downloadUrl": "https://github.com/borisduin/public-releases/releases/download/pricereader-v1.7.20/app-release.apk"
+  "apkUrl": "https://github.com/borisduin/public-releases/releases/download/pricereader-v1.7.21/app-release.apk",
+  "sha256": "8cfdce1ee1d91fd9b7761aa26e5ef423bd649d4c5a1f0f2884784ee1c50d704e",
+  "releaseNotes": "- Nueva barra de progreso en tiempo real (porcentaje, productos procesados y tiempo estimado) al generar el catálogo PDF\n- Notificación de finalización y resumen mediante Snackbar y diálogo al concluir o fallar la exportación PDF\n- Bloqueo de concurrencia en 3 capas para evitar ejecuciones simultáneas y archivos PDF vacíos\n- Optimización de PdfGenerator (reutilización de imagen placeholder y cancelación cooperativa) y escritura con buffer en PdfExportWorker",
+  "downloadUrl": "https://github.com/borisduin/public-releases/releases/download/pricereader-v1.7.21/app-release.apk"
 }
