@@ -1,9 +1,9 @@
 {
-  "versionCode": 21,
-  "versionName": "1.7.9",
+  "versionCode": 23,
+  "versionName": "1.7.11",
   "minSupportedVersionCode": 1,
-  "apkUrl": "https://github.com/borisduin/public-releases/releases/download/pricereader-v1.7.9/app-release.apk",
-  "sha256": "88397307feff882121ef505a2cd3b170a69b7acaae27e13b76ea4c8a9faa7139",
-  "releaseNotes": "Estabilidad y Direct Boot en arranque sin desbloqueo; correccion del cambio de lista de precios sobre el producto en pantalla; dialogo obligatorio sin omision en forceUpdate y validacion de permiso para instalar APKs; catalogo optimizado con ListAdapter/DiffUtil; Room v5 con busqueda indexada por codigo, eliminacion de consultas N+1, clientes OkHttp/Moshi compartidos y exportacion PDF en WorkManager.",
-  "downloadUrl": "https://github.com/borisduin/public-releases/releases/download/pricereader-v1.7.9/app-release.apk"
+  "apkUrl": "https://github.com/borisduin/public-releases/releases/download/pricereader-v1.7.11/app-release.apk",
+  "sha256": "f309a3bbb505c19cbf9ef2e879de9cfce1e607bd82787ab86e823d5cc5179671",
+  "releaseNotes": "- Caché de imágenes por lotes concurrentes en ImageCacheWorker con paginación por cursor, transacciones agrupadas en Room y retardo entre lotes\n- Nuevo ajuste configurable en Ajustes: Tamaño de lote para caché de imágenes (1–20, default 5)\n- Habilitado R8 (isMinifyEnabled + shrinkResources), lint abortOnError, exportación de esquema Room (5.json) y network_security_config.xml\n- Migración de MainActivity y SettingsActivity a ViewBinding + layouts modulares y extracción de DirectBootPolicy",
+  "downloadUrl": "https://github.com/borisduin/public-releases/releases/download/pricereader-v1.7.11/app-release.apk"
 }
