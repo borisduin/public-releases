@@ -1,9 +1,9 @@
 {
-  "versionCode": 27,
-  "versionName": "1.7.15",
+  "versionCode": 30,
+  "versionName": "1.7.18",
   "minSupportedVersionCode": 1,
-  "apkUrl": "https://github.com/borisduin/public-releases/releases/download/pricereader-v1.7.15/app-release.apk",
-  "sha256": "fc7dfa3060c50da5c0a22ed059ec05285eba2d159751091499b6bd579b933786",
-  "releaseNotes": "- Optimización de sincronización: evita reescribir productos y precios sin cambios en SQLite, eliminando recargas innecesarias del índice FTS4\n- Limpieza automática de precios de listas deseleccionadas y mantenimiento post-sincronización (optimización FTS4, VACUUM condicional y checkpoint WAL)\n- Corrección de empaquetado APK (v1.7.15) para asegurar compatibilidad de instalación en actualización OTA\n- Nuevo selector de tema de la aplicación (Seguir al sistema, Claro y Oscuro) en Personalización con soporte para modo oscuro y estilos Squircle\n- Nueva pantalla de Personalización para configurar una imagen predeterminada para productos sin foto (escáner, catálogo y PDF)",
-  "downloadUrl": "https://github.com/borisduin/public-releases/releases/download/pricereader-v1.7.15/app-release.apk"
+  "apkUrl": "https://github.com/borisduin/public-releases/releases/download/pricereader-v1.7.18/app-release.apk",
+  "sha256": "4428a27f9bb9b8b22f1e39e48c3605dcbc081ee70d0bcfa9529dbff9b8b2022e",
+  "releaseNotes": "- Rediseño visual completo a Material 3 con paleta corporativa (Cobalt Navy y Emerald Retail), modo Edge-to-Edge y mejoras en modo claro/oscuro\n- Pantalla principal simplificada: se retiran botones redundantes y se accede a la información de imagen mediante pulsación larga sobre la foto del producto\n- Mejoras en escáner (retícula 16:9 y linterna), catálogo adaptable, configuración en pestañas y desplazamiento en modo horizontal (landscape) con teclado\n- Corrección de idempotencia en EdgeToEdgeHelper y optimizaciones de sincronización y mantenimiento SQLite/FTS4",
+  "downloadUrl": "https://github.com/borisduin/public-releases/releases/download/pricereader-v1.7.18/app-release.apk"
 }
