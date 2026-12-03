@@ -1,9 +1,9 @@
 {
-  "versionCode": 19,
-  "versionName": "1.7.7",
+  "versionCode": 21,
+  "versionName": "1.7.9",
   "minSupportedVersionCode": 1,
-  "apkUrl": "https://github.com/borisduin/public-releases/releases/download/pricereader-v1.7.7/app-release.apk",
-  "sha256": "698422ec88c98cc411251945be6ae12fe0f7830cac812cd1cc80de52b8741aed",
-  "releaseNotes": "Fix: el campo de búsqueda ya no se ve con texto negro invisible en modo oscuro cuando la pantalla está en horizontal (tablet): se reemplazó `textColor`/`textColorHint` hardcodeados por `?attr/colorOnSurface` para que el color lo gobierne el tema Material, con alpha 0.87 en el hint para mantener el contraste contra la superficie oscura #2A2435.",
-  "downloadUrl": "https://github.com/borisduin/public-releases/releases/download/pricereader-v1.7.7/app-release.apk"
+  "apkUrl": "https://github.com/borisduin/public-releases/releases/download/pricereader-v1.7.9/app-release.apk",
+  "sha256": "88397307feff882121ef505a2cd3b170a69b7acaae27e13b76ea4c8a9faa7139",
+  "releaseNotes": "Estabilidad y Direct Boot en arranque sin desbloqueo; correccion del cambio de lista de precios sobre el producto en pantalla; dialogo obligatorio sin omision en forceUpdate y validacion de permiso para instalar APKs; catalogo optimizado con ListAdapter/DiffUtil; Room v5 con busqueda indexada por codigo, eliminacion de consultas N+1, clientes OkHttp/Moshi compartidos y exportacion PDF en WorkManager.",
+  "downloadUrl": "https://github.com/borisduin/public-releases/releases/download/pricereader-v1.7.9/app-release.apk"
 }
