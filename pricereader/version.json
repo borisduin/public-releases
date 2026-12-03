@@ -1,9 +1,9 @@
 {
-  "versionCode": 23,
-  "versionName": "1.7.11",
+  "versionCode": 26,
+  "versionName": "1.7.14",
   "minSupportedVersionCode": 1,
-  "apkUrl": "https://github.com/borisduin/public-releases/releases/download/pricereader-v1.7.11/app-release.apk",
-  "sha256": "f309a3bbb505c19cbf9ef2e879de9cfce1e607bd82787ab86e823d5cc5179671",
-  "releaseNotes": "- Caché de imágenes por lotes concurrentes en ImageCacheWorker con paginación por cursor, transacciones agrupadas en Room y retardo entre lotes\n- Nuevo ajuste configurable en Ajustes: Tamaño de lote para caché de imágenes (1–20, default 5)\n- Habilitado R8 (isMinifyEnabled + shrinkResources), lint abortOnError, exportación de esquema Room (5.json) y network_security_config.xml\n- Migración de MainActivity y SettingsActivity a ViewBinding + layouts modulares y extracción de DirectBootPolicy",
-  "downloadUrl": "https://github.com/borisduin/public-releases/releases/download/pricereader-v1.7.11/app-release.apk"
+  "apkUrl": "https://github.com/borisduin/public-releases/releases/download/pricereader-v1.7.14/app-release.apk",
+  "sha256": "7571b8725d004957055c447c106ceda6eea98095ea139a99ce5194f229f0a998",
+  "releaseNotes": "- Optimización de sincronización: evita reescribir productos y precios sin cambios en SQLite, eliminando recargas innecesarias del índice FTS4\n- Limpieza automática de precios de listas deseleccionadas y mantenimiento post-sincronización (optimización FTS4, VACUUM condicional y checkpoint WAL)\n- Nuevo selector de tema de la aplicación (Seguir al sistema, Claro y Oscuro) en Personalización con soporte para modo oscuro y estilos Squircle\n- Nueva pantalla de Personalización para configurar una imagen predeterminada para productos sin foto (escáner, catálogo y PDF)",
+  "downloadUrl": "https://github.com/borisduin/public-releases/releases/download/pricereader-v1.7.14/app-release.apk"
 }
