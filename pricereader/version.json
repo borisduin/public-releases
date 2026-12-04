@@ -1,9 +1,9 @@
 {
-  "versionCode": 35,
-  "versionName": "1.7.23",
+  "versionCode": 36,
+  "versionName": "1.7.24",
   "minSupportedVersionCode": 1,
-  "apkUrl": "https://github.com/borisduin/public-releases/releases/download/pricereader-v1.7.23/app-release.apk",
-  "sha256": "8b67f681708584b176233c5c034e156bb9adb411583924c717a26b442c941724",
-  "releaseNotes": "- Nueva opción en Configuración (pestaña Lector) para mostrar u ocultar la etiqueta de lista de precios en la pantalla principal\n- Compatibilidad con respaldos JSON/preferencias manteniendo el selector disponible en el menú superior",
-  "downloadUrl": "https://github.com/borisduin/public-releases/releases/download/pricereader-v1.7.23/app-release.apk"
+  "apkUrl": "https://github.com/borisduin/public-releases/releases/download/pricereader-v1.7.24/app-release.apk",
+  "sha256": "49487b4d65646c3f376347733f29640d3503db2a3bdc89f612005aedfb06c485",
+  "releaseNotes": "- Imagen de producto más amplia en pantalla principal vertical (hasta 560dp)\n- Eliminación de overdraw en las 8 pantallas y actualización de Room a versión estable 2.7.1\n- Optimización de actualizaciones del catálogo (notifyItemRangeChanged) y modularización de exportación PDF\n- Limpieza de configuración AGP 9.0, eliminación de warnings de Kotlin/lint y Gradle Configuration Cache",
+  "downloadUrl": "https://github.com/borisduin/public-releases/releases/download/pricereader-v1.7.24/app-release.apk"
 }
