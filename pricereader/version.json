@@ -1,9 +1,9 @@
 {
-  "versionCode": 36,
-  "versionName": "1.7.24",
+  "versionCode": 37,
+  "versionName": "1.7.25",
   "minSupportedVersionCode": 1,
-  "apkUrl": "https://github.com/borisduin/public-releases/releases/download/pricereader-v1.7.24/app-release.apk",
-  "sha256": "49487b4d65646c3f376347733f29640d3503db2a3bdc89f612005aedfb06c485",
-  "releaseNotes": "- Imagen de producto más amplia en pantalla principal vertical (hasta 560dp)\n- Eliminación de overdraw en las 8 pantallas y actualización de Room a versión estable 2.7.1\n- Optimización de actualizaciones del catálogo (notifyItemRangeChanged) y modularización de exportación PDF\n- Limpieza de configuración AGP 9.0, eliminación de warnings de Kotlin/lint y Gradle Configuration Cache",
-  "downloadUrl": "https://github.com/borisduin/public-releases/releases/download/pricereader-v1.7.24/app-release.apk"
+  "apkUrl": "https://github.com/borisduin/public-releases/releases/download/pricereader-v1.7.25/app-release.apk",
+  "sha256": "a22592418187e36e357f892295e020b7b5694719d21d29d6c570a9baaef23c27",
+  "releaseNotes": "- Corrección de cola de sincronización (APPEND_OR_REPLACE) para evitar bloqueos tras fallos iniciales.\n- Auto-sincronización al abrir condicionada a credenciales configuradas y estado de sincronización preciso.\n- Propagación de errores de API sanitizados y sincronización inmediata al guardar o importar credenciales.",
+  "downloadUrl": "https://github.com/borisduin/public-releases/releases/download/pricereader-v1.7.25/app-release.apk"
 }
