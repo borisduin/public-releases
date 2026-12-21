@@ -1,9 +1,9 @@
 {
-  "versionCode": 37,
-  "versionName": "1.7.25",
+  "versionCode": 38,
+  "versionName": "1.7.26",
   "minSupportedVersionCode": 1,
-  "apkUrl": "https://github.com/borisduin/public-releases/releases/download/pricereader-v1.7.25/app-release.apk",
-  "sha256": "a22592418187e36e357f892295e020b7b5694719d21d29d6c570a9baaef23c27",
-  "releaseNotes": "- Corrección de cola de sincronización (APPEND_OR_REPLACE) para evitar bloqueos tras fallos iniciales.\n- Auto-sincronización al abrir condicionada a credenciales configuradas y estado de sincronización preciso.\n- Propagación de errores de API sanitizados y sincronización inmediata al guardar o importar credenciales.",
-  "downloadUrl": "https://github.com/borisduin/public-releases/releases/download/pricereader-v1.7.25/app-release.apk"
+  "apkUrl": "https://github.com/borisduin/public-releases/releases/download/pricereader-v1.7.26/app-release.apk",
+  "sha256": "7ce7173deaafca564fb3c761b5eb01b84124e9bb378797c6a4369c7ce4bff7f1",
+  "releaseNotes": "- Nuevo selector de proveedor en tiempo real (Firebase / Firestore o Mercure Blackclaw SSE) en Configuración -> Tiempo real.\n- Cliente Mercure SSE con soporte de Hub URL, múltiples topics ({terminal}/{channel}), Bearer JWT opcional, Last-Event-ID y reconexión exponencial.\n- Parser compatible con eventos Firestore, sobres de PosRemoteEventPublisher y disparadores de sincronización de catálogo.",
+  "downloadUrl": "https://github.com/borisduin/public-releases/releases/download/pricereader-v1.7.26/app-release.apk"
 }
