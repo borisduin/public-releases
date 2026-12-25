@@ -1,22 +1,22 @@
 {
-  "version": "1.19.1",
-  "versionCode": 29,
-  "minSupportedVersionCode": 27,
+  "version": "2.0.0",
+  "versionCode": 30,
+  "minSupportedVersionCode": 28,
   "forceUpdate": false,
   "signing_cert_sha256": "900f63bc89b0f1306d2e5903a639af6a7e46a7dca7341a77acee383f4dbbf92c",
   "previous_signing_cert_sha256": "900f63bc89b0f1306d2e5903a639af6a7e46a7dca7341a77acee383f4dbbf92c",
   "upgrade_install_mode": "in-place",
-  "downloadUrl": "https://github.com/borisduin/public-releases/releases/download/quiniela-mobile-v1.19.1/quiniela-mobile-v1.19.1.apk",
-  "apk_sha256": "74f472ef50720ad318b79067e4b65b98787c926c058e722de896325cb8d3a8fe",
-  "apk_size_bytes": 26880944,
-  "released_at": "2026-09-24T19:24:43Z",
-  "publishedAt": "2026-09-24T19:24:43Z",
-  "github_release_tag": "quiniela-mobile-v1.19.1",
-  "github_release_id": 396008107,
-  "github_release_url": "https://github.com/borisduin/public-releases/releases/tag/quiniela-mobile-v1.19.1",
+  "downloadUrl": "https://github.com/borisduin/public-releases/releases/download/quiniela-mobile-v2.0.0/quiniela-mobile-v2.0.0.apk",
+  "apk_sha256": "83356aa71377eefde3674e0ee4772eaa739ff038b8a6cd2fae4ee34d11c5edd9",
+  "apk_size_bytes": 25668855,
+  "released_at": "2026-12-25T05:58:06Z",
+  "publishedAt": "2026-12-25T05:58:06Z",
+  "github_release_tag": "quiniela-mobile-v2.0.0",
+  "github_release_id": 496990811,
+  "github_release_url": "https://github.com/borisduin/public-releases/releases/tag/quiniela-mobile-v2.0.0",
   "releaseNotes": {
-    "es": "Version 1.19.1 (Build 29) disponible.",
-    "en": "Version 1.19.1 (Build 29) available."
+    "es": "v2.0.0 (Build 30): Migración completa a mi-quiniela-go REST API (Ktor 3.0.3), eliminación de supabase-kt, FCM nativo, refresh single-flight y paridad con RFC 7807.",
+    "en": "v2.0.0 (Build 30): Full cutover to mi-quiniela-go REST API (Ktor 3.0.3), supabase-kt removed, native FCM push, single-flight refresh, and RFC 7807 error parity."
   },
   "deprecated": false,
   "runtime": "kotlin-android-native",
@@ -52,6 +52,14 @@
       "deprecated": true,
       "deprecatedReason": "Superseded by v1.19.1",
       "legacyDownloadUrl": "https://github.com/borisduin/public-releases/releases/download/quiniela-mobile-v1.18.2/quiniela-mobile-v1.18.2.apk"
+    },
+    {
+      "version": "1.19.1",
+      "versionCode": 29,
+      "runtime": "kotlin-android-native",
+      "deprecated": true,
+      "deprecatedReason": "Superseded by v2.0.0",
+      "legacyDownloadUrl": "https://github.com/borisduin/public-releases/releases/download/quiniela-mobile-v1.19.1/quiniela-mobile-v1.19.1.apk"
     }
   ]
 }
