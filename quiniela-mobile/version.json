@@ -1,22 +1,22 @@
 {
-  "version": "2.0.0",
-  "versionCode": 30,
-  "minSupportedVersionCode": 28,
+  "version": "2.1.0",
+  "versionCode": 31,
+  "minSupportedVersionCode": 29,
   "forceUpdate": false,
   "signing_cert_sha256": "900f63bc89b0f1306d2e5903a639af6a7e46a7dca7341a77acee383f4dbbf92c",
   "previous_signing_cert_sha256": "900f63bc89b0f1306d2e5903a639af6a7e46a7dca7341a77acee383f4dbbf92c",
   "upgrade_install_mode": "in-place",
-  "downloadUrl": "https://github.com/borisduin/public-releases/releases/download/quiniela-mobile-v2.0.0/quiniela-mobile-v2.0.0.apk",
-  "apk_sha256": "83356aa71377eefde3674e0ee4772eaa739ff038b8a6cd2fae4ee34d11c5edd9",
-  "apk_size_bytes": 25668855,
-  "released_at": "2026-12-25T05:58:06Z",
-  "publishedAt": "2026-12-25T05:58:06Z",
-  "github_release_tag": "quiniela-mobile-v2.0.0",
-  "github_release_id": 496990811,
-  "github_release_url": "https://github.com/borisduin/public-releases/releases/tag/quiniela-mobile-v2.0.0",
+  "downloadUrl": "https://github.com/borisduin/public-releases/releases/download/quiniela-mobile-v2.1.0/quiniela-mobile-v2.1.0.apk",
+  "apk_sha256": "3a5e4e978574d22a3e0bc0e3c70ff8425e5f6d778b64e093cd177ab95081112b",
+  "apk_size_bytes": 26326615,
+  "released_at": "2026-12-26T20:41:46Z",
+  "publishedAt": "2026-12-26T20:41:46Z",
+  "github_release_tag": "quiniela-mobile-v2.1.0",
+  "github_release_id": 498839140,
+  "github_release_url": "https://github.com/borisduin/public-releases/releases/tag/quiniela-mobile-v2.1.0",
   "releaseNotes": {
-    "es": "v2.0.0 (Build 30): Migración completa a mi-quiniela-go REST API (Ktor 3.0.3), eliminación de supabase-kt, FCM nativo, refresh single-flight y paridad con RFC 7807.",
-    "en": "v2.0.0 (Build 30): Full cutover to mi-quiniela-go REST API (Ktor 3.0.3), supabase-kt removed, native FCM push, single-flight refresh, and RFC 7807 error parity."
+    "es": "v2.1.0 (Build 31): Renovación integral UI/UX — i18n completo ES/EN (209 llaves, español mexicano, biometría Android), header único con regreso, PullToRefresh, Retry y selector de quiniela, banner preventivo de créditos insuficientes en MatchCard, mejoras de accesibilidad/Switch biométrico, fuente Rajdhani y paleta oscura alineada con Web.",
+    "en": "v2.1.0 (Build 31): Full UI/UX overhaul — complete EN/ES i18n (209 keys, Mexican Spanish, Android biometric copy), single TopAppBar with back navigation, PullToRefresh, Retry & pool switcher, proactive insufficient-credits banner on MatchCard, a11y/biometric Switch fixes, bundled Rajdhani fonts, and Web-aligned dark Neon palette."
   },
   "deprecated": false,
   "runtime": "kotlin-android-native",
@@ -60,6 +60,14 @@
       "deprecated": true,
       "deprecatedReason": "Superseded by v2.0.0",
       "legacyDownloadUrl": "https://github.com/borisduin/public-releases/releases/download/quiniela-mobile-v1.19.1/quiniela-mobile-v1.19.1.apk"
+    },
+    {
+      "version": "2.0.0",
+      "versionCode": 30,
+      "runtime": "kotlin-android-native",
+      "deprecated": true,
+      "deprecatedReason": "Superseded by v2.1.0",
+      "legacyDownloadUrl": "https://github.com/borisduin/public-releases/releases/download/quiniela-mobile-v2.0.0/quiniela-mobile-v2.0.0.apk"
     }
   ]
 }
