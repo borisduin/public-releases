@@ -1,22 +1,22 @@
 {
-  "version": "2.1.0",
-  "versionCode": 31,
-  "minSupportedVersionCode": 29,
+  "version": "2.2.0",
+  "versionCode": 32,
+  "minSupportedVersionCode": 30,
   "forceUpdate": false,
   "signing_cert_sha256": "900f63bc89b0f1306d2e5903a639af6a7e46a7dca7341a77acee383f4dbbf92c",
   "previous_signing_cert_sha256": "900f63bc89b0f1306d2e5903a639af6a7e46a7dca7341a77acee383f4dbbf92c",
   "upgrade_install_mode": "in-place",
-  "downloadUrl": "https://github.com/borisduin/public-releases/releases/download/quiniela-mobile-v2.1.0/quiniela-mobile-v2.1.0.apk",
-  "apk_sha256": "3a5e4e978574d22a3e0bc0e3c70ff8425e5f6d778b64e093cd177ab95081112b",
-  "apk_size_bytes": 26326615,
-  "released_at": "2026-12-26T20:41:46Z",
-  "publishedAt": "2026-12-26T20:41:46Z",
-  "github_release_tag": "quiniela-mobile-v2.1.0",
-  "github_release_id": 498839140,
-  "github_release_url": "https://github.com/borisduin/public-releases/releases/tag/quiniela-mobile-v2.1.0",
+  "downloadUrl": "https://github.com/borisduin/public-releases/releases/download/quiniela-mobile-v2.2.0/quiniela-mobile-v2.2.0.apk",
+  "apk_sha256": "feaa179a6c2e285531f4386668439b917fa349c9931fc02ac7ff4676fb219732",
+  "apk_size_bytes": 26507875,
+  "released_at": "2026-12-27T01:28:47Z",
+  "publishedAt": "2026-12-27T01:28:47Z",
+  "github_release_tag": "quiniela-mobile-v2.2.0",
+  "github_release_id": 499055330,
+  "github_release_url": "https://github.com/borisduin/public-releases/releases/tag/quiniela-mobile-v2.2.0",
   "releaseNotes": {
-    "es": "v2.1.0 (Build 31): Renovación integral UI/UX — i18n completo ES/EN (209 llaves, español mexicano, biometría Android), header único con regreso, PullToRefresh, Retry y selector de quiniela, banner preventivo de créditos insuficientes en MatchCard, mejoras de accesibilidad/Switch biométrico, fuente Rajdhani y paleta oscura alineada con Web.",
-    "en": "v2.1.0 (Build 31): Full UI/UX overhaul — complete EN/ES i18n (209 keys, Mexican Spanish, Android biometric copy), single TopAppBar with back navigation, PullToRefresh, Retry & pool switcher, proactive insufficient-credits banner on MatchCard, a11y/biometric Switch fixes, bundled Rajdhani fonts, and Web-aligned dark Neon palette."
+    "es": "v2.2.0 (Build 32): Paridad completa de usuario final (Olas M1–M4) — bypass de cierre/estado de partido/owner_joins_as_player=false, puntos ganados y borradores protegidos, explorar quinielas públicas, info/premios/pagos/devolver créditos/salir, H2H y desglose comunitario, billetera/ledger/beneficios/MercadoPago, notificaciones y preferencias, cambio de contraseña y catálogos de país/zona horaria.",
+    "en": "v2.2.0 (Build 32): Full end-user Quinielas parity (Waves M1–M4) — lock bypass/match status/owner_joins_as_player=false parity, earned points & draft preservation, public pools discovery, pool info/prizes/payment methods/return credits/leave, H2H & predictions breakdown, wallet/ledger/benefits/MercadoPago checkout, notifications & preferences, change password & country/timezone catalog pickers."
   },
   "deprecated": false,
   "runtime": "kotlin-android-native",
@@ -68,6 +68,14 @@
       "deprecated": true,
       "deprecatedReason": "Superseded by v2.1.0",
       "legacyDownloadUrl": "https://github.com/borisduin/public-releases/releases/download/quiniela-mobile-v2.0.0/quiniela-mobile-v2.0.0.apk"
+    },
+    {
+      "version": "2.1.0",
+      "versionCode": 31,
+      "runtime": "kotlin-android-native",
+      "deprecated": true,
+      "deprecatedReason": "Superseded by v2.2.0",
+      "legacyDownloadUrl": "https://github.com/borisduin/public-releases/releases/download/quiniela-mobile-v2.1.0/quiniela-mobile-v2.1.0.apk"
     }
   ]
 }
